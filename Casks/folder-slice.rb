@@ -1,8 +1,8 @@
 # frozen_string_literal: true
 
 cask "folder-slice" do
-  version "1.3.0"
-  sha256 "2e742eaa42d0b2adae5ddee09849975733ba73a14dad67733467b2a05f4ada30"
+  version "1.3.1"
+  sha256 "2024aa8fb207e2a0192f50073c525bc6dade75f6db2b2a5786202442d77ea032"
 
   url "https://github.com/feeeeling/FolderSlice/releases/download/v#{version}/FolderSlice-v#{version}.dmg"
   name "Folder Slice"
